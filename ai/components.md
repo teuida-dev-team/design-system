@@ -1,6 +1,6 @@
 # 컴포넌트 (써도 되는 것)
 
-갱신 2026-11-17. 여기 없는 부품은 쓰지 않아요. 스펙(크기·여백·토큰·배리언트별 차이)은 부품마다 링크된 파일에 있어요.
+갱신 2026-12-02. 여기 없는 부품은 쓰지 않아요. 스펙(크기·여백·토큰·배리언트별 차이)은 부품마다 링크된 파일에 있어요.
 
 ## 공통 (146)
 
@@ -176,7 +176,7 @@
 - **Word Card/2 Line** — 두 줄 단어 카드 (기본·정답·오답). Word Card 가족. 쓰는 곳: 보캡. · 속성: type:failed·default·success · [스펙](components/word-card-2-line.md)
 - **Word Card/Type D** — 단어 카드 D형 (힌트 보기·소리 버튼). 쓰는 곳(실제 앱): 리뷰 · 보캡. · 속성: hint:on·off / audio:off·on · [스펙](components/word-card-type-d.md)
 
-## 기능 전용 (81)
+## 기능 전용 (83)
 
 한 기능에서만 쓰는 부품이에요. 다른 기능에 쓰려면 먼저 확인해요.
 
@@ -261,6 +261,8 @@
 - **Icon/Speed 1.5x 16** — 1.5배속 아이콘 16px. · SVG: [기본](../assets/icons/icon-speed-1-5x-16.svg)
 - **Icon/Level 32** — 레벨 1~4 아이콘 32px. 색을 바꾸지 않음. · 속성: level:1·2·3·4 · SVG: [level=1](../assets/icons/icon-level-32--level-1.svg), [level=2](../assets/icons/icon-level-32--level-2.svg), [level=3](../assets/icons/icon-level-32--level-3.svg), [level=4](../assets/icons/icon-level-32--level-4.svg)
 - **Year End Recap/Illustration Card** — 연말결산 일러스트 카드: 위에 일러스트, 아래에 작은 라벨·제목·설명 2줄. theme = 배경 색과 일러스트, 글자는 인스턴스에서 직접 바꿔 씀. 웹 온보딩 결과·이벤트 결과 카드에도 같은 구조로 씀. · 속성: theme:green·red·purple·blue · [스펙](components/year-end-recap-illustration-card.md)
+- **Button/Social Login** — 로그인 방식 선택 화면의 소셜 로그인 버튼 (327x54, Corner Radius 8). • 언제: 로그인 방식 선택, 회원가입 방식 선택 • provider: google(흰 바탕·검정 글자) / apple(#242424) / facebook(#4371AC) / email(#A0A2A6) • 신규가입: facebook·email은 기존 계정 로그인만 되고 신규가입은 안 됨 • 브랜드 색(apple·facebook)은 각 사 가이드 색이라 토큰을 쓰지 않음 • 최근 쓴 방식 표시가 필요하면 Badge/Last Used를 위에 따로 올림 (버튼 안에 들어 있지 않음) · 속성: provider:google·apple·facebook·email · [스펙](components/button-social-login.md)
+- **Badge/Last Used** — "최근에 쓴 것"을 표시하는 작은 민트 알약 (81x27, Corner Radius 20). 어느 부품 위에든 따로 올려서 씀. • 언제: 여러 선택지 중 직전에 쓴 하나를 표시할 때 • 쓰지 말 것: 두 개 이상에 동시에, 새로 만드는 화면에서 기본값 표시용 • 올리는 법: 표시할 부품 위에 겹쳐 놓음. 로그인에서는 버튼 오른쪽 위에 걸침(위로 12, 오른쪽에서 12) • 함께: Button/Social Login 등 선택지로 쓰이는 부품 · [스펙](components/badge-last-used.md)
 
 ## 화면 뼈대 (2)
 
