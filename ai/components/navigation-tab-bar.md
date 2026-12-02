@@ -14,8 +14,8 @@
     - Navigation/Tab Bar Cell: 94x56, 세로 정렬, 여백 위아래 12 (Spacing/12) · 좌우 16 (Spacing/16), 간격 2 (Spacing/2), 부품 Navigation/Tab Bar Cell
   - 배리언트 `tab count=4, text=false`: 375x56, 면 background-secondary, 선 border-secondary
   - 배리언트 `tab count=5, text=false`: 375x56, 면 background-secondary, 선 border-secondary
-  - 배리언트 `tab count=4, text=true`: 375x66, 면 background-secondary, 선 border-secondary
-  - 배리언트 `tab count=5, text=true`: 375x66, 면 background-secondary, 선 border-secondary
+  - 배리언트 `tab count=4, text=true`: 375x66, 면 background-secondary, 선 border-secondary, 글자 text-highlight
+  - 배리언트 `tab count=5, text=true`: 375x66, 면 background-secondary, 선 border-secondary, 글자 text-highlight
   - 배리언트 `tab count=5, text=false` 자세히 (기준과 다른 부분):
       - Navigation/Tab Bar Cell: 75x56, 세로 정렬, 여백 위아래 12 (Spacing/12) · 좌우 16 (Spacing/16), 간격 2 (Spacing/2), 부품 Navigation/Tab Bar Cell
       - Navigation/Tab Bar Cell: 75x56, 세로 정렬, 여백 위아래 12 (Spacing/12) · 좌우 16 (Spacing/16), 간격 2 (Spacing/2), 부품 Navigation/Tab Bar Cell

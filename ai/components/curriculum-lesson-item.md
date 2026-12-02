@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Curriculum
 
-커리큘럼 행 — 정식 컴포넌트. Default / Focused / Lock / Lock_Focused / Key / Key_Focused.
+커리큘럼 행 — 정식 컴포넌트. Default / Focused / Lock / Lock_Focused / Key / Key_Focused. 파일 내 388개 사용.
 
 속성: type:default·focused·lock·lock_focused·key·key_focused
 

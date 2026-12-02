@@ -2,9 +2,9 @@
 
 묶음: 기능 전용 · Practice
 
-프랙티스 단어 셀. Position × Blank(빈칸 여부) 9종.
+프랙티스 단어 셀. Position(Default / Answer_One / Answer_Front / Answer_Middle / Answer_End) × Blank(빈칸 여부) 9종.
 
-속성: position:default·answer_one·answer_end·answer_middle·answer_front·blank_one / blank:false·true
+속성: position:default·answer_one·answer_end·answer_middle·answer_front·blank_one·blank_end·blank_front·blank_middle / blank:false·true
 
 - 스펙 (px, 기준 `position=default, blank=false`; 괄호 = 토큰 이름, "토큰 없음" = 숫자·색 직접):
   - 전체: 20x44, 세로 정렬, 여백 위아래 2 (Spacing/2) · 좌우 0, 간격 -4 (토큰 없음)

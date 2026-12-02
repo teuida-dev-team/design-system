@@ -1,0 +1,128 @@
+/* TEUIDA 시안 키트 — 피그마 없이 HTML로 시안을 그릴 때 쓰는 화면 틀과 기본 부품.
+   값은 Design Library 부품 스펙 그대로. 색은 tokens.css의 용도 토큰만 쓴다.
+   각 부품 요소에는 data-ds="부품 이름" data-variant="배리언트"를 꼭 단다 (피그마로 옮길 때 이걸 읽는다).
+   쓰는 법: ai/mockup.md */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap");
+@import url("../tokens/tokens.css");
+
+/* ---------- 바탕: 시안 여러 장을 나란히 ---------- */
+.t-board { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; padding: 40px; background: #E9E9EC; min-height: 100vh; box-sizing: border-box; }
+.t-board-item { display: flex; flex-direction: column; gap: 12px; }
+.t-board-label { font: 700 14px/20px "Noto Sans", "Noto Sans KR", sans-serif; color: #3F3F3F; }
+.t-board-note { font: 400 13px/19px "Noto Sans", "Noto Sans KR", sans-serif; color: #616161; max-width: 375px; }
+
+/* ---------- 화면 틀 (375 x 812, iPhone 기준) ---------- */
+.t-screen {
+  --t-font: "Noto Sans", "Noto Sans KR", "Noto Sans JP", sans-serif;
+  position: relative; width: 375px; height: 812px; overflow: hidden; flex: none;
+  display: flex; flex-direction: column; box-sizing: border-box;
+  background: var(--color-background-primary); color: var(--color-text-primary);
+  font-family: var(--t-font); box-shadow: 0 2px 16px rgba(0, 0, 0, .08);
+}
+.t-screen *, .t-screen *::before, .t-screen *::after { box-sizing: border-box; }
+.t-screen.t-white { background: var(--color-background-secondary); }
+.t-body { flex: 1; display: flex; flex-direction: column; min-height: 0; padding: 20px var(--spacing-screen-horizontal) 0; gap: var(--spacing-item-gap); }
+.t-bottom { padding: 12px 24px 0; display: flex; flex-direction: column; gap: 8px; }
+.t-screen img.t-icon, .t-icon { width: 24px; height: 24px; display: block; flex: none; }
+.t-icon.s20 { width: 20px; height: 20px; } .t-icon.s16 { width: 16px; height: 16px; } .t-icon.s32 { width: 32px; height: 32px; } .t-icon.s44 { width: 44px; height: 44px; }
+
+/* ---------- System/Status Bar iOS (375x44) ---------- */
+.t-statusbar { height: 44px; flex: none; display: flex; align-items: center; justify-content: space-between; padding: 0 22px 0 32px; background: var(--color-background-secondary); }
+.t-statusbar.t-clear { background: transparent; }
+.t-statusbar .t-time { font: 600 15px/20px -apple-system, "SF Pro Text", var(--t-font); color: var(--color-icon-primary); letter-spacing: -.2px; }
+.t-statusbar .t-sys { display: flex; gap: 5px; align-items: center; }
+.t-statusbar .t-sys i { display: block; background: var(--color-icon-primary); }
+.t-statusbar .t-sig { width: 17px; height: 10px; clip-path: polygon(0 70%, 20% 70%, 20% 100%, 0 100%, 0 70%, 27% 50%, 47% 50%, 47% 100%, 27% 100%, 27% 50%, 54% 25%, 74% 25%, 74% 100%, 54% 100%, 54% 25%, 80% 0, 100% 0, 100% 100%, 80% 100%, 80% 0); }
+.t-statusbar .t-bat { width: 24px; height: 11px; border-radius: 3px; }
+
+/* ---------- System/Home Indicator iOS (375x34) ---------- */
+.t-homeindicator { height: 34px; flex: none; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 8px; }
+.t-homeindicator::after { content: ""; width: 134px; height: 5px; border-radius: 9999px; background: var(--color-icon-primary); }
+
+/* ---------- Navigation/Top Nav (375x50) ---------- */
+.t-topnav { height: 50px; flex: none; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 13px 16px; background: var(--color-background-secondary); border-bottom: 1px solid var(--color-border-secondary); }
+.t-topnav .t-left, .t-topnav .t-right { display: flex; align-items: center; gap: 8px; }
+.t-topnav .t-right { justify-content: flex-end; }
+.t-topnav .t-title { font: 700 16px/22px var(--t-font); color: var(--color-text-primary); text-align: center; white-space: nowrap; }
+.t-topnav .t-textbtn { font: 500 16px/22px var(--t-font); color: var(--color-text-secondary); }
+
+/* ---------- Button/Full Width (327x48 · 54) ---------- */
+.t-btn { width: 100%; height: 48px; flex: none; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 10px 16px; border-radius: var(--radius-8); border: 0;
+  font: 700 16px/22px var(--t-font); background: var(--color-button-primary); color: var(--color-button-text-primary); }
+.t-btn.t-54 { height: 54px; }
+.t-btn.t-outline { background: transparent; box-shadow: inset 0 0 0 1px var(--color-button-outline-secondary); color: var(--color-button-text-secondary); }
+.t-btn.t-secondary { background: var(--color-button-secondary); color: var(--color-button-text-secondary); }
+.t-btn.t-white { background: var(--color-background-secondary); color: var(--color-text-highlight); }
+.t-btn.t-disabled { background: var(--color-button-inactive); color: var(--color-button-text-inactive); }
+.t-btn.t-outline.t-disabled { background: transparent; color: var(--color-button-text-inactive); }
+.t-row { display: flex; gap: 8px; } .t-row > * { flex: 1; min-width: 0; }
+
+/* ---------- Button/Sub 38 ---------- */
+.t-btn-sub { height: 38px; display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 8px 10px; border-radius: var(--radius-8); background: var(--color-button-tertiary); color: var(--color-button-text-highlight); font: 500 14px/20px var(--t-font); }
+
+/* ---------- Chip/Filter (32) ---------- */
+.t-chips { display: flex; gap: var(--spacing-chip-gap); flex-wrap: wrap; }
+.t-chip { height: 32px; display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px; border-radius: var(--radius-full); font: 700 14px/20px var(--t-font); background: var(--color-button-secondary); color: var(--color-text-secondary); }
+.t-chip.t-on { background: var(--color-button-primary); color: var(--color-button-text-primary); }
+
+/* ---------- List/Option Item (335x72) ---------- */
+.t-option { min-height: 72px; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 14px; background: var(--color-background-secondary); box-shadow: inset 0 0 0 2px var(--color-background-primary); font: 500 16px/22px var(--t-font); color: var(--color-text-primary); }
+.t-option.t-selected { box-shadow: inset 0 0 0 2px var(--color-border-highlight); }
+.t-option .t-grow { flex: 1; min-width: 0; }
+
+/* ---------- Input/Text Field (327x48) ---------- */
+.t-field { height: 48px; display: flex; align-items: center; gap: 10px; padding: 13px 14px; border-radius: var(--radius-8); background: var(--color-background-secondary); font: 500 16px/22px var(--t-font); color: var(--color-text-tertiary); }
+.t-field.t-typing, .t-field.t-focused { box-shadow: inset 0 0 0 1px var(--color-border-highlight); }
+.t-field.t-typing, .t-field.t-completed, .t-field.t-error { color: var(--color-text-primary); }
+.t-field.t-error { box-shadow: inset 0 0 0 1px var(--color-text-alert); }
+.t-field-msg { font: 400 12px/18px var(--t-font); color: var(--color-text-alert); padding: 0 4px; }
+
+/* ---------- Progress/Linear (4) ---------- */
+.t-progress { height: 4px; flex: none; background: rgba(0, 0, 0, .2); position: relative; }
+.t-progress > i { position: absolute; inset: 0 auto 0 0; background: var(--color-button-primary); }
+
+/* ---------- 카드 (부품 아님 — 화면 안 묶음용 면. 피그마에서는 auto layout 프레임) ---------- */
+.t-card { background: var(--color-background-secondary); border-radius: var(--radius-12); padding: var(--spacing-card-padding-large); display: flex; flex-direction: column; gap: 8px; }
+
+/* ---------- Navigation/Tab Bar (375x56 · 66) ---------- */
+.t-tabbar { height: 66px; flex: none; display: flex; justify-content: space-around; align-items: center; background: var(--color-background-secondary); border-top: 1px solid var(--color-border-secondary); }
+.t-tab { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 16px; font: 700 10px/16px var(--t-font); color: var(--color-icon-unselected); }
+.t-tab img { width: 24px; height: 24px; opacity: .45; }
+.t-tab.t-on { color: var(--color-text-highlight); }
+.t-tab.t-on img { opacity: 1; }
+
+/* ---------- 딤 + Dialog/Basic (298) ---------- */
+.t-dim { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: var(--color-background-dim-02); z-index: 10; }
+.t-dim.t-strong { background: var(--color-background-dim-01); }
+.t-dim.t-sheet-wrap { align-items: flex-end; }
+.t-dialog { width: 298px; display: flex; flex-direction: column; gap: 24px; padding: 28px 24px 24px; border-radius: 20px; background: var(--color-background-secondary); }
+.t-dialog .t-text { display: flex; flex-direction: column; gap: 12px; }
+.t-dialog h3 { margin: 0; font: 800 20px/28px var(--t-font); color: var(--color-text-primary); }
+.t-dialog p { margin: 0; font: 400 14px/20px var(--t-font); color: var(--color-text-secondary); }
+.t-dialog .t-btn { height: 44px; }
+
+/* ---------- Bottom Sheet/Basic (375) ---------- */
+.t-sheet { width: 100%; display: flex; flex-direction: column; gap: 20px; padding: 16px 20px 34px; border-radius: 20px 20px 0 0; background: var(--color-background-secondary); }
+.t-sheet .t-top { display: flex; justify-content: flex-end; }
+.t-sheet .t-text { display: flex; flex-direction: column; gap: 8px; }
+.t-sheet h3 { margin: 0; font: 700 20px/28px var(--t-font); color: var(--color-text-primary); }
+.t-sheet p { margin: 0; font: 400 14px/20px var(--t-font); color: var(--color-text-secondary); }
+.t-sheet .t-content { display: flex; flex-direction: column; gap: 8px; }
+
+/* ---------- Toast/Basic ---------- */
+/* tooltip-bg-toast(#616161) · tooltip-text-secondary(#FFFFFF): tokens.css에 없는 툴팁 전용 토큰이라 값으로 적음 */
+.t-toast { position: absolute; left: 50%; bottom: 120px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 10px; padding: 12px; border-radius: 6px; background: #616161; color: #FFFFFF; font: 400 12px/18px var(--t-font); white-space: nowrap; z-index: 11; }
+
+/* ---------- 키트에 없는 부품 자리 (그림 대신 이름 박스) ---------- */
+.t-slot { display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px; border-radius: var(--radius-8); border: 1.5px dashed #8E9AAF; background: repeating-linear-gradient(135deg, #F7F8FB 0 8px, #EEF1F6 8px 16px); font: 500 12px/16px var(--t-font); color: #5B6475; }
+.t-slot.t-new { border-color: #FF7298; color: #C2365C; background: #FFF4F7; }
+
+/* ---------- 텍스트 스타일 (tokens.css의 .text-* 와 같음. 짧은 이름) ---------- */
+.t-h1 { font: 800 24px/34px var(--t-font); } .t-h2 { font: 800 22px/30px var(--t-font); } .t-h3 { font: 800 20px/28px var(--t-font); }
+.t-h4 { font: 700 18px/26px var(--t-font); } .t-h5 { font: 700 16px/22px var(--t-font); }
+.t-s1b { font: 700 16px/22px var(--t-font); } .t-s1m { font: 500 16px/22px var(--t-font); } .t-s1r { font: 400 16px/22px var(--t-font); }
+.t-s2b { font: 700 14px/20px var(--t-font); } .t-s2m { font: 500 14px/20px var(--t-font); } .t-s2r { font: 400 14px/20px var(--t-font); }
+.t-b1 { font: 400 16px/22px var(--t-font); } .t-b2 { font: 400 14px/20px var(--t-font); }
+.t-cap { font: 400 12px/18px var(--t-font); } .t-capm { font: 500 12px/18px var(--t-font); }
+.c-primary { color: var(--color-text-primary); } .c-secondary { color: var(--color-text-secondary); } .c-tertiary { color: var(--color-text-tertiary); }
+.c-highlight { color: var(--color-text-highlight); } .c-alert { color: var(--color-text-alert); } .c-correct { color: var(--color-text-correct); }

@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Weekly Progress
 
-위클리 프로그레스 하루 칸 상태.
+위클리 프로그레스 하루 칸 상태. 쓰는 곳(실제 앱): 레슨.
 
 속성: state:completed·default·potion / day-type:milestone·daily
 

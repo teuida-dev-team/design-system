@@ -4,7 +4,7 @@
 
 말하기 마이크 버튼 (on·success·failed·mute). • 언제: 말하기 문제에서 녹음 시작·결과 표시 • 쓰지 말 것: 소리 듣기 (→ Button/Circle Icon) • 함께: Speaking/VUI, Speaking/Listening Bar
 
-속성: state:on·success·failed·mute·off·failed_1
+속성: state:on·success·success_1·failed_1·failed·off·mute
 
 - 스펙 (px, 기준 `state=mute`; 괄호 = 토큰 이름, "토큰 없음" = 숫자·색 직접):
   - 전체: 72x72, 가로 정렬, 여백 20 (Spacing/20), 간격 13.3 (토큰 없음), Corner Radius full (Radius/full), 면 button-primary

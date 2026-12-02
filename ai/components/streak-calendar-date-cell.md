@@ -2,9 +2,9 @@
 
 묶음: 기능 전용 · Streak
 
-캘린더 날짜 숫자 칸 44x28. 기본, 선택, 연속 구간(시작·중간·끝) 모양을 고름.
+캘린더 날짜 숫자 칸 44x28. 학습 기록 캘린더에 씀. type으로 기본, 선택, 연속 구간(시작·중간·끝) 모양을 고름.
 
-속성: type:freezemiddle·active·today·default·milestone·start
+속성: type:freezemiddle·active·today·default·milestone·start·middle·end·freezeend·freezestart
 
 - 스펙 (px, 기준 `type=active`; 괄호 = 토큰 이름, "토큰 없음" = 숫자·색 직접):
   - 전체: 42x28

@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Video
 
-영상 위 재생 속도 표시 (1.5x).
+영상 위 재생 속도 표시 (1.5x). 쓰는 곳(스프린트 화면): 리뷰.
 
 - 스펙 (px; 괄호 = 토큰 이름, "토큰 없음" = 숫자·색 직접):
   - 전체: 67x30, 가로 정렬, 여백 위아래 5 (토큰 없음) · 좌우 10 (Spacing/10), 간격 2 (Spacing/2), Corner Radius full (Radius/full), 면 button-play-transparent 40%

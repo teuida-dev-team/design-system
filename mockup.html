@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>시안 그리기 · TEUIDA 디자인 시스템</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="alternate" type="text/markdown" href="ai/mockup.md">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#F5F5F5;--surface:#FFFFFF;--ink:#252525;--ink2:#616161;--ink3:#9E9E9E;--line:#E8E8E8;--mint:#00E2B9;--mint-ink:#00A1A2;--mint-soft:#E8FFF2;--warn:#FF3F59;--warn-soft:#FFF0F2;--thumb:#2C2C2C;--thumb-light:#EFEFEF;--code:#F0F0F0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161616;--surface:#202020;--ink:#EDEDED;--ink2:#B5B5B5;--ink3:#8A8A8A;--line:#333;--mint-ink:#3BEDBC;--mint-soft:#0F2E27;--warn-soft:#3A1A1F;--thumb:#2C2C2C;--thumb-light:#EFEFEF;--code:#2A2A2A}}
+:root[data-theme="dark"]{--bg:#161616;--surface:#202020;--ink:#EDEDED;--ink2:#B5B5B5;--ink3:#8A8A8A;--line:#333;--mint-ink:#3BEDBC;--mint-soft:#0F2E27;--warn-soft:#3A1A1F;--thumb:#2C2C2C;--thumb-light:#EFEFEF;--code:#2A2A2A}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--mint-ink)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--code);padding:1px 5px;border-radius:4px}
+pre{background:var(--code);padding:14px;border-radius:8px;overflow:auto}pre code{background:none;padding:0}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;background:var(--surface);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font-weight:800;letter-spacing:-.2px}
+.brand b{font-weight:500;color:var(--ink2)}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--mint)}
+.menu{display:none;border:0;background:none;color:var(--ink);font-size:22px;padding:8px;cursor:pointer}
+.wrap{display:flex;max-width:1240px;margin:0 auto}
+.side{position:sticky;top:56px;align-self:flex-start;width:200px;flex:none;padding:24px 12px;height:calc(100vh - 56px);overflow:auto}
+.side a{display:block;padding:8px 12px;border-radius:8px;color:var(--ink2);text-decoration:none;font-weight:500}
+.side a:hover{background:var(--surface)}
+.side a[aria-current]{background:var(--surface);color:var(--ink);font-weight:700}
+.upd{margin:20px 12px 0;font-size:12px;color:var(--ink3);line-height:1.7}.upd a{display:inline;padding:0;color:var(--ink3)}
+main{flex:1;min-width:0;padding:32px 32px 80px}
+main p>img{max-width:100%;height:auto;display:block;margin:16px 0;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+h1{font-size:28px;line-height:1.3;margin:0 0 8px;font-weight:800;letter-spacing:-.4px}
+h2{font-size:20px;margin:40px 0 10px;font-weight:800;scroll-margin-top:70px}
+h2 small{font-size:14px;color:var(--ink3);font-weight:500}
+h3{font-size:16px;margin:24px 0 8px;font-weight:700}
+.lead,main>p:first-of-type{color:var(--ink2);font-size:16px}
+.note{color:var(--ink2);margin:4px 0}
+.tbl{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--ink2);background:var(--bg);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td code{white-space:nowrap}
+tr.dep td{opacity:.5}
+.val{white-space:nowrap;color:var(--ink2)}
+.sw{display:inline-block;vertical-align:-4px;width:18px;height:18px;border-radius:5px;margin-right:8px;background:var(--c);box-shadow:inset 0 0 0 1px rgba(127,127,127,.35)}
+.sw.none{background:repeating-linear-gradient(45deg,transparent 0 3px,var(--line) 3px 6px)}
+.bar{display:inline-block;height:10px;background:var(--mint);border-radius:2px;margin-right:8px;vertical-align:0}
+.radii{display:flex;flex-wrap:wrap;gap:12px}
+.rad{display:flex;flex-direction:column;gap:4px;width:130px;font-size:13px}
+.rad span{width:64px;height:48px;background:var(--mint-soft);border:2px solid var(--mint)}
+.rad small{color:var(--ink3)}
+.callout{background:var(--warn-soft);border-left:3px solid var(--warn);padding:12px 14px;border-radius:8px;margin:12px 0}
+.box{display:inline-block;width:14px;height:14px;border:1.5px solid var(--ink3);border-radius:3px;vertical-align:-2px}
+li:has(.box){list-style:none;margin-left:-20px}
+input[type=search]{width:100%;max-width:520px;height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}
+input[type=search]:focus{outline:2px solid var(--mint);border-color:transparent}
+.filters{position:sticky;top:56px;z-index:3;background:var(--bg);padding:12px 0;display:flex;flex-direction:column;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink2);border-radius:8px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+.chip.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.cnt{color:var(--ink3);font-size:13px;margin:0}
+.cat{color:var(--ink2);font-size:14px;margin:22px 0 8px;text-transform:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{background:var(--thumb);height:170px;display:flex;align-items:center;justify-content:center;padding:10px}
+.thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.thumb.on-light{background:#EFEFEF}
+.card.small .thumb{height:96px}.card.small .thumb img{max-height:56px}
+.body{padding:12px 14px 14px}
+.body h4{margin:0 0 4px;font-size:14px;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:-.2px}
+.body p{margin:0 0 6px;font-size:13.5px;color:var(--ink)}
+.kv{font-size:13px;color:var(--ink2);margin-top:3px}
+.kv span{display:inline-block;min-width:64px;margin-right:8px;font-weight:700;color:var(--ink)}
+.var{margin-top:8px;font-size:12px;color:var(--ink3);font-family:ui-monospace,Menlo,monospace}
+.warn{margin-left:6px;font:700 11px/1 "Noto Sans KR";color:var(--warn);background:var(--warn-soft);padding:3px 6px;border-radius:4px;vertical-align:1px}
+.arc{margin-top:8px}
+.arow{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.why{flex:none;width:200px;font-size:13px;font-weight:700;color:var(--ink2)}
+.names{display:flex;flex-wrap:wrap;gap:6px}
+.names code{font-size:12px}
+[hidden]{display:none!important}
+@media (max-width:860px){
+ .menu{display:block}
+ .side{position:fixed;top:56px;left:0;right:0;width:auto;height:auto;max-height:calc(100vh - 56px);background:var(--surface);border-bottom:1px solid var(--line);z-index:6;display:none;padding:8px 16px 16px}
+ body.open .side{display:block}
+ main{padding:24px 16px 64px}
+ .top{padding:0 16px}
+ h1{font-size:24px}
+ .grid{grid-template-columns:1fr}
+ .arow{flex-direction:column;gap:6px}.why{width:auto}
+}
+.spec{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.spec summary{cursor:pointer;font-weight:700;color:var(--mint-ink);font-size:14px}
+.card:has(.spec[open]){grid-column:1/-1;flex-direction:row}
+.card:has(.spec[open]) .thumb{width:240px;flex:none;height:auto;min-height:200px;align-items:flex-start;padding-top:24px}
+.card:has(.spec[open]) .body{flex:1;min-width:0}
+.spec h5{margin:16px 0 4px;font-size:13px}
+.spec td{font-size:13px}.spec td code,.spec .tk,.spec .prim{white-space:normal;word-break:break-all}
+.legend{font-size:12px;color:var(--ink2)}
+.tk,.prim,.raw{font:12px/1.3 ui-monospace,Menlo,monospace;padding:1px 5px;border-radius:4px;white-space:nowrap}
+.tk{background:var(--mint-soft);color:var(--mint-ink)}
+.prim{background:var(--code);color:var(--ink2)}
+.raw{background:var(--warn-soft);color:var(--warn)}
+.has-spec{margin-left:6px;font:700 11px/1 "Noto Sans KR";color:var(--mint-ink);background:var(--mint-soft);padding:3px 6px;border-radius:4px;vertical-align:1px}
+@media (max-width:860px){.card:has(.spec[open]){flex-direction:column}.card:has(.spec[open]) .thumb{width:auto}}
+.fixn{margin-left:6px;font:700 11px/1 "Noto Sans KR";color:var(--warn);background:var(--warn-soft);padding:3px 6px;border-radius:4px}
+.ind{display:inline-block;width:calc(var(--d)*14px)}
+.callout ul{margin:6px 0 0;padding-left:18px}.callout li{font-size:13px;margin:3px 0}
+.foot{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--ink3)}
+.body h4 a{color:inherit;text-decoration:none}
+.cp{margin-left:4px;border:0;background:none;color:var(--ink3);cursor:pointer;font-size:13px;padding:2px 4px;border-radius:4px}
+.cp:hover{background:var(--code)}.cp.ok{color:var(--mint-ink)}.cp.ok::after{content:" 복사됨";font:12px "Noto Sans KR"}
+.card:target{outline:2px solid var(--mint)}
+.dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:12px 0}
+.dl a{display:flex;flex-direction:column;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);text-decoration:none;font:700 14px ui-monospace,Menlo,monospace}
+.dl a:hover{border-color:var(--mint)}.dl small{font:12px "Noto Sans KR";color:var(--ink2);margin-top:2px}
+.vd{margin-top:14px}.vd summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--ink2)}
+.vd h6{margin:14px 0 4px;font-size:12px}
+.svgs{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}.svgs a{font-size:11px;padding:2px 6px;border:1px solid var(--line);border-radius:4px;text-decoration:none;color:var(--ink2)}
+.card.small .thumb img{width:48px;height:48px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.toc a{padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink2);text-decoration:none;font-size:13px}.toc small{color:var(--ink3)}
+.scr-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.scr{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}
+.scr h4{margin:0 0 2px;font-size:14px}.scr .no{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px;background:var(--mint-soft);color:var(--mint-ink);font-size:12px;margin-right:6px}
+.scr .flow{margin:0;font-size:12px;color:var(--ink2)}.scr .src{margin:2px 0 0;font-size:11px;color:var(--ink3)}
+.imgs{display:flex;gap:8px;margin-top:8px}.imgs figure{margin:0;flex:1;min-width:0}.imgs img{width:100%;border-radius:8px;border:1px solid var(--line);display:block}
+.imgs figcaption{font-size:11px;color:var(--ink3);text-align:center;margin-top:2px}
+.imgs .none div{aspect-ratio:375/812;display:flex;align-items:center;justify-content:center;text-align:center;border:1.5px dashed var(--warn);border-radius:8px;color:var(--warn);font-size:12px;font-weight:700}
+.scr details{margin-top:8px}.scr summary{font-size:12px;cursor:pointer;color:var(--ink2)}
+.parts{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.parts a,.parts span{font:11px ui-monospace,Menlo,monospace;padding:2px 5px;border-radius:4px}
+.parts a{background:var(--mint-soft);color:var(--mint-ink);text-decoration:none}.parts span{background:var(--code);color:var(--ink3);text-decoration:line-through}
+
+/* 스트릭: 조건 넣고 보기 */
+.pk{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:4px 18px 22px;margin:18px 0 28px}
+.pk>h2{margin-top:20px}
+.pk-ctl{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;margin:14px 0 8px}
+.pk-ctl label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--ink2);font-weight:700}
+.pk-ctl select,.pk-ctl input[type=number]{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:160px}
+.pk-ctl input[type=number]{width:110px;min-width:0}
+.pk-zoom{flex-direction:row!important;align-items:center;gap:6px!important;font-weight:500}
+.pk-slide{display:flex;align-items:center;gap:12px;margin:2px 0 12px;flex-wrap:wrap}
+.pk-slide span{font-size:12px;color:var(--ink3);white-space:nowrap}
+#pk-rng{flex:1;min-width:0;accent-color:var(--mint)}
+.pk-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.pk-chip{border:1px solid var(--line);background:var(--bg);color:var(--ink2);border-radius:8px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer}
+.pk-chip:hover{border-color:var(--mint);color:var(--ink)}
+.pk-out{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:12px}
+.pk-out.z2{grid-template-columns:repeat(auto-fill,minmax(344px,1fr))}
+.pk-card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column;align-items:stretch;padding:18px 10px 0;min-height:170px}
+.pk-card.pk-off{border-color:var(--warn)}
+.pk-box{margin:auto;position:relative;overflow:hidden;flex:none;border-radius:6px}
+.pk-box i{display:block;position:absolute;left:0;top:0;transform-origin:0 0;background-repeat:no-repeat}
+.pk-none{margin:auto;padding:18px 10px;max-width:170px;text-align:center;font-size:12px;color:var(--ink3);border:1px dashed var(--line);border-radius:10px;line-height:1.5}
+.pk-meta{margin-top:0;border-top:1px solid var(--line);background:var(--surface);padding:10px 12px;margin:0 -10px}
+.pk-meta h4{margin:0 0 5px;font-size:13px;font-weight:700}
+.pk-meta code{font-size:12px;display:inline-block;white-space:normal}
+.pk-meta p{margin:6px 0 0;font-size:12px;color:var(--ink2);line-height:1.5}
+ul.pk-warn{margin:0 0 14px;padding:11px 14px 11px 30px;background:var(--warn-soft);border:1px solid var(--warn);border-radius:10px;font-size:13px}
+ul.pk-warn li{margin:4px 0}
+@media (max-width:760px){.pk{padding:4px 12px 18px}.pk-ctl select{min-width:0}.pk-slide span{display:none}.pk-out,.pk-out.z2{grid-template-columns:1fr}}
+</style></head>
+<body><header class="top"><a class="brand" href="index.html"><span class="dot"></span>TEUIDA <b>디자인 시스템</b></a>
+<button class="menu" aria-label="메뉴" onclick="document.body.classList.toggle('open')">☰</button></header>
+<div class="wrap"><nav class="side"><a href="index.html">시작하기</a><a href="rules.html">작업 규칙</a><a href="components.html">컴포넌트</a><a href="tokens.html">토큰</a><a href="streak.html">스트릭</a><a href="screens.html">현행 화면</a><a href="description.html">디스크립션</a><a href="mockup.html" aria-current="page">시안 그리기</a><a href="changelog.html">변경 기록</a><a href="ai.html">Claude용 안내</a><p class="upd">갱신 2026-12-02<br><a href="ai/mockup.md">이 페이지 Markdown</a></p></nav>
+<main><h1>시안 그리기 (피그마 없이)</h1>
+<p>피그마 편집 권한이 없어도 디자인 시스템대로 시안을 그리는 방법이에요. 팀원과 팀원이 쓰는 Claude가 HTML로 시안을 만들고, 피그마로 옮길 때는 시안에 적힌 <strong>부품표</strong>를 보고 그대로 조립해요.</p>
+<ul>
+<li>시안은 HTML 한 장으로 만들어요. Claude 아티팩트, Claude Design, 로컬 파일 어디서 열어도 똑같이 보여요.</li>
+<li>피그마로 옮기는 건 디자인 시스템 담당자가 해요. 그래서 <strong>어떤 부품·배리언트를 썼는지가 시안 안에 남아 있어야</strong> 해요.</li>
+</ul>
+<h2>키트</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>파일</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="kit/teuida-kit.css"><code>kit/teuida-kit.css</code></a></td>
+<td>화면 틀(375×812), 상태바·홈 인디케이터, 기본 부품, 텍스트 스타일. 색은 <a href="tokens/tokens.css"><code>tokens/tokens.css</code></a>를 불러와 씀</td>
+</tr>
+<tr>
+<td><a href="kit/teuida-kit.js"><code>kit/teuida-kit.js</code></a></td>
+<td>화면마다 부품표를 자동으로 붙이고, <code>window.teuidaMockup()</code>으로 시안 데이터를 돌려줌</td>
+</tr>
+<tr>
+<td><a href="kit/starter.html"><code>kit/starter.html</code></a></td>
+<td>예시 3장 (목록 고르기, 바텀시트, 확인 창). <strong>여기서 복사해 시작해요</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>다른 곳에서 쓸 때는 사이트 주소로 불러와요.</p>
+<pre><code class="language-html">&lt;link rel=&quot;stylesheet&quot; href=&quot;https://teuida-dev-team.github.io/design-system/kit/teuida-kit.css&quot;&gt;
+&lt;script src=&quot;https://teuida-dev-team.github.io/design-system/kit/teuida-kit.js&quot; defer&gt;&lt;/script&gt;
+</code></pre>
+<p>외부 파일을 못 불러오는 곳이면 두 파일 내용을 <code>&lt;style&gt;</code>·<code>&lt;script&gt;</code> 안에 그대로 붙여 넣어요. 이때 tokens.css 내용도 같이 붙여요.</p>
+<h2>키트에 있는 부품</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>부품</th>
+<th>클래스</th>
+<th>배리언트 고르는 클래스</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>System/Status Bar iOS</td>
+<td><code>t-statusbar</code></td>
+<td>투명 바탕 <code>t-clear</code></td>
+</tr>
+<tr>
+<td>System/Home Indicator iOS</td>
+<td><code>t-homeindicator</code></td>
+<td></td>
+</tr>
+<tr>
+<td>Navigation/Top Nav</td>
+<td><code>t-topnav</code> (안에 <code>t-left</code> <code>t-title</code> <code>t-right</code>)</td>
+<td></td>
+</tr>
+<tr>
+<td>Navigation/Tab Bar</td>
+<td><code>t-tabbar</code> + <code>t-tab</code></td>
+<td>선택된 칸 <code>t-on</code></td>
+</tr>
+<tr>
+<td>Button/Full Width</td>
+<td><code>t-btn</code></td>
+<td><code>t-54</code> · <code>t-outline</code> · <code>t-secondary</code> · <code>t-white</code> · <code>t-disabled</code></td>
+</tr>
+<tr>
+<td>Button/Sub 38</td>
+<td><code>t-btn-sub</code></td>
+<td></td>
+</tr>
+<tr>
+<td>Chip/Filter</td>
+<td><code>t-chip</code> (묶을 때 <code>t-chips</code>)</td>
+<td>켜짐 <code>t-on</code></td>
+</tr>
+<tr>
+<td>List/Option Item</td>
+<td><code>t-option</code></td>
+<td>선택 <code>t-selected</code></td>
+</tr>
+<tr>
+<td>Input/Text Field</td>
+<td><code>t-field</code></td>
+<td><code>t-typing</code> · <code>t-focused</code> · <code>t-completed</code> · <code>t-error</code> (+ 아래 <code>t-field-msg</code>)</td>
+</tr>
+<tr>
+<td>Progress/Linear</td>
+<td><code>t-progress</code> + 안에 <code>&lt;i style="width:40%"&gt;</code></td>
+<td></td>
+</tr>
+<tr>
+<td>Dialog/Basic</td>
+<td><code>t-dim</code> 안에 <code>t-dialog</code></td>
+<td>진한 딤 <code>t-dim t-strong</code></td>
+</tr>
+<tr>
+<td>Bottom Sheet/Basic</td>
+<td><code>t-dim t-sheet-wrap</code> 안에 <code>t-sheet</code></td>
+<td>버튼 2개 반반은 <code>t-row</code>로 묶기</td>
+</tr>
+<tr>
+<td>Toast/Basic</td>
+<td><code>t-toast</code></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>화면 틀: <code>t-screen</code> (바탕 background-primary), 흰 바탕 화면은 <code>t-screen t-white</code>. 안쪽은 <code>t-body</code>(좌우 20), 아래 버튼 자리는 <code>t-bottom</code>.</li>
+<li>글자: <code>t-h1</code>~<code>t-h5</code>, <code>t-s1b</code>·<code>t-s1m</code>·<code>t-s2b</code>… (텍스트 스타일 이름 줄임), 색은 <code>c-primary</code>·<code>c-secondary</code>·<code>c-highlight</code> 등. 전체 텍스트 스타일 클래스는 tokens.css의 <code>.text-*</code>.</li>
+<li>아이콘: <a href="assets/icons/"><code>assets/icons/</code></a>의 SVG를 <code>&lt;img class="t-icon"&gt;</code>로 넣어요. 파일 이름은 부품 이름을 소문자로 바꾼 것 (<code>Icon/Close 24</code> → <code>icon-close-24.svg</code>). 아이콘 색은 파일에 들어 있는 색 그대로예요.</li>
+</ul>
+<h2>키트에 없는 부품</h2>
+<p><a href="components.html">컴포넌트 목록</a>에 있는데 키트에 없는 부품(단어 카드, 커리큘럼, 스트릭 등)은 <strong>직접 비슷하게 그리지 않아요.</strong> 점선 이름 박스로 자리만 잡아요.</p>
+<pre><code class="language-html">&lt;div class=&quot;t-slot&quot; style=&quot;width:335px;height:220px&quot;
+     data-ds=&quot;Word Card/Basic&quot; data-variant=&quot;state=default_volume-on&quot; data-text=&quot;학교&quot;&gt;
+  Word Card/Basic&lt;br&gt;state=default_volume-on
+&lt;/div&gt;
+</code></pre>
+<ul>
+<li>크기는 그 부품 스펙(<code>ai/components/{이름}.md</code>)의 크기를 그대로 써요.</li>
+<li>모양이 꼭 보여야 하면 부품 스펙의 그림(<code>components.json</code>의 <code>image</code>)을 박스 옆에 참고로 붙여요. 그림을 잘라 화면에 끼워 넣지는 않아요.</li>
+</ul>
+<h2>목록에 없는 게 꼭 필요하면</h2>
+<p>새 부품이 필요하면 그려도 돼요. 대신 표시를 해요.</p>
+<pre><code class="language-html">&lt;div class=&quot;t-slot t-new&quot; data-ds=&quot;NEW: 친구 초대 카드&quot; data-text=&quot;…&quot;&gt;새로 필요: 친구 초대 카드&lt;/div&gt;
+</code></pre>
+<ul>
+<li><code>data-ds</code>를 <code>NEW:</code>로 시작하면 부품표에 빨갛게 표시돼요. 직접 그린 경우에도 <code>NEW:</code> 표시는 꼭 달아요.</li>
+<li>색·간격은 새로 그려도 토큰으로 써요 (<code>var(--color-…)</code>, <code>var(--spacing-…)</code>).</li>
+<li>보고할 때 "새로 필요한 부품" 목록으로 따로 알려요. 라이브러리에 넣을지는 디자인 시스템 담당자가 정해요.</li>
+</ul>
+<h2>부품표 규칙 (꼭)</h2>
+<p>피그마로 옮기는 사람이 이 표만 보고 조립해요.</p>
+<ol>
+<li>부품 하나에 요소 하나. 그 요소에 <code>data-ds="부품 이름"</code>과 <code>data-variant="속성=값, 속성=값"</code>을 달아요.</li>
+<li>부품 이름·배리언트는 <a href="data/components.json"><code>data/components.json</code></a>과 부품 스펙에 적힌 글자 그대로 써요. 지어내지 않아요.</li>
+<li>글자가 들어가는 부품은 화면에 보이는 그 글자를 넣어요. 글자가 없는 부품(상태바 등)에는 <code>data-no-text</code>를 달아요.</li>
+<li>시안 여러 장은 <code>t-board</code> 안에 <code>t-board-item</code>으로 나란히 놓고, <code>t-board-label</code>에 <code>기능 / 상태</code> 이름을 적어요 (예: <code>코스 선택 / 기본</code>).</li>
+<li>키트 JS를 넣으면 화면 아래에 부품표가 자동으로 붙어요. 표에 빠진 부품이 없는지 보고 넘겨요.</li>
+</ol>
+<h2>넘기기 전에 확인</h2>
+<ul>
+<li><span class="box"></span> 사이트 목록에 없는 부품을 쓰지 않았거나, 썼다면 <code>NEW:</code> 표시를 했다</li>
+<li><span class="box"></span> hex 값·임의 숫자를 직접 넣지 않았다 (키트 클래스, <code>var(--color-…)</code>, <code>var(--spacing-…)</code>만)</li>
+<li><span class="box"></span> 같은 행동은 같은 버튼 배리언트다 (「계속하기」가 화면마다 다르지 않다)</li>
+<li><span class="box"></span> 한 화면에 fill 버튼은 하나다. 글자 버튼을 알약 모양으로 만들지 않았다</li>
+<li><span class="box"></span> 학습 화면은 스크롤 없이 한 화면(812)에 다 들어간다. 넘치면 간격부터 줄인다</li>
+<li><span class="box"></span> 화면마다 달라야 하는 값(진행 숫자, 제목)을 실제로 바꿨다</li>
+<li><span class="box"></span> 모든 화면에 상태바·홈 인디케이터가 똑같이 있다</li>
+<li><span class="box"></span> 부품표에 빠진 부품이 없다</li>
+</ul>
+<h2>넘기는 법</h2>
+<ul>
+<li>시안 HTML(링크나 파일)과 함께 이렇게 적어요: 무슨 기능의 어떤 화면인지, 기획서 링크, 새로 필요한 부품 목록.</li>
+<li>피그마로 옮겨 달라고 할 때는 부품표가 들어간 그 HTML을 그대로 넘겨요. 캡처 이미지만 넘기면 부품을 다시 추측해야 해요.</li>
+</ul><footer class="foot">틀린 내용이 있거나 필요한 부품·토큰이 없으면 디자인 시스템 담당자에게 알려 주세요. 사이트와 피그마가 다르면 피그마가 기준이에요.</footer></main></div>
+<script>document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();try{navigator.clipboard.writeText(b.dataset.copy);b.classList.add('ok');setTimeout(()=>b.classList.remove('ok'),1200);}catch(_){}}));</script></body></html>

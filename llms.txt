@@ -1,6 +1,6 @@
 # TEUIDA 디자인 시스템
 
-> TEUIDA 앱 화면을 피그마에서 만들 때 따르는 기준. 이 사이트는 읽는 곳이고, 화면 작업은 피그마에서 한다. 피그마 라이브러리(Design Library)가 원본이며 다르면 피그마가 기준이다. 갱신 2026-12-02.
+> TEUIDA 앱 화면을 만들 때 따르는 기준. 피그마 편집 권한이 있으면 피그마에서, 없으면 시안 키트(kit/)로 HTML 시안을 그린다. 피그마 라이브러리(Design Library)가 원본이며 다르면 피그마가 기준이다. 갱신 2026-12-02.
 
 ## 꼭 지킬 것
 
@@ -14,11 +14,12 @@
 
 - [시작하기 · 작업 순서](ai/index.md)
 - [작업 규칙: 색 고르는 법, 하지 말 것, 상황별 기준 부품, 이름 규칙, 알려진 빈칸](ai/rules.md)
-- [컴포넌트 목록: 써도 되는 컴포넌트 250개, 묶음·설명·속성. 부품별 스펙은 ai/components/{이름}.md](ai/components.md)
+- [컴포넌트 목록: 써도 되는 컴포넌트 251개, 묶음·설명·속성. 부품별 스펙은 ai/components/{이름}.md](ai/components.md)
 - [토큰: 색·간격·Corner Radius·그림자·텍스트 스타일](ai/tokens.md)
 - [스트릭 가이드라인: 식물 아이콘 그리는 기준(캔버스·컬러·얼굴), 스트릭 부품 17개를 언제 쓰나, 상태·연속 일수별로 어느 배리언트를 쓰나, 하면 안 되는 것](ai/streak.md)
 - [현행 화면: 기능 18개, 화면 168장, 플로우 순서, 화면별 쓴 부품](ai/screens.md) (데이터: data/screens.json)
 - [디스크립션: 쓰는 법, 배치, 그림 주석, 모범 페이지](ai/description.md)
+- [시안 그리기 (피그마 없이): 시안 키트로 HTML 시안 만들기, 부품표 규칙, 키트에 없는 부품·새 부품 표시, 넘기기 전 확인](ai/mockup.md)
 - [변경 기록](ai/changelog.md)
 - [Claude용 안내: 부품 판단 규칙](ai/ai.md)
 
@@ -27,3 +28,9 @@
 - [data/components.json](data/components.json): 써도 되는 부품 전체. 이름으로 찾는다. 여기 없는 부품은 쓰지 않는다
 - [data/tokens.json](data/tokens.json): 토큰 값과 용도
 - [tokens/tokens.json](tokens/tokens.json): 토큰 코드용 (DTCG 형식). CSS 파일도 같은 폴더
+
+## 시안 키트
+
+- [kit/teuida-kit.css](kit/teuida-kit.css): 화면 틀·기본 부품·텍스트 스타일 (tokens.css를 불러옴)
+- [kit/teuida-kit.js](kit/teuida-kit.js): 화면마다 부품표 자동 생성, window.teuidaMockup()
+- [kit/starter.html](kit/starter.html): 예시 3장. 여기서 복사해 시작

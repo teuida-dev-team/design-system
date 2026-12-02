@@ -26,5 +26,4 @@ iOS 26 유리 원 버튼 44 (뒤로·닫기·더보기·알림·글자). • 언
       - Glass Effect: 80x44, Corner Radius full (Radius/full)
       - Retry: 41x22, 글자색 text-secondary, 글자 Button 1/M
   - 배리언트 `type=more` 자세히 (기준과 다른 부분):
-      - Fill + Shadow: 44x44, Corner Radius full (Radius/full), 면 black (기본 색) + background-secondary + #444444 (토큰 없음) 60% + #F8F8F8 (토큰 없음) 20%
       - Icon/Menu 24: 24x24, 부품 Icon/Menu 24

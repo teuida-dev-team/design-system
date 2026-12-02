@@ -2,9 +2,9 @@
 
 묶음: 여러 기능 패턴 · Streak
 
-스트릭 상태 아이콘 (해야 함·진행 중·긴급·완료·없음).
+스트릭 상태 아이콘 (해야 함·진행 중·긴급·완료·없음). 쓰는 곳(실제 앱): 레슨 · 리뷰 · 설정 · 온보딩.
 
-속성: state:doing-emergency·doing-morning·doing-morning-n·done·none·todo
+속성: state:doing-emergency·doing-morning·doing-morning-n·done·none·todo·doing-afternoon·doing-evening
 
 - 스펙 (px, 기준 `state=doing-emergency`; 괄호 = 토큰 이름, "토큰 없음" = 숫자·색 직접):
   - 전체: 52x40

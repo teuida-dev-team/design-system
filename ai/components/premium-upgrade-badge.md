@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Premium
 
-프리미엄 유도 배지 (Try·Premium·Upgrade).
+프리미엄 유도 배지 (Try·Premium·Upgrade). 쓰는 곳(실제 앱): 리뷰.
 
 속성: type:try·premium·upgrade
 

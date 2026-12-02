@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Community
 
-커뮤니티 상단 탭 (Study·General).
+커뮤니티 상단 탭 (Study·General). 쓰는 곳(실제 앱): 커뮤니티.
 
 - 스펙 (px; 괄호 = 토큰 이름, "토큰 없음" = 숫자·색 직접):
   - 전체: 375x45, 세로 정렬, 여백 위 16 (Spacing/16) · 오른 0 · 아래 0 · 왼 0, 간격 20 (Spacing/20), 면 background-secondary

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>TEUIDA 시안 키트 예시</title>
+<!-- 다른 곳에서 쓸 때는 아래 두 줄을 사이트 주소로 바꿔 붙인다:
+     https://teuida-dev-team.github.io/design-system/kit/teuida-kit.css
+     https://teuida-dev-team.github.io/design-system/kit/teuida-kit.js -->
+<link rel="stylesheet" href="teuida-kit.css">
+<script src="teuida-kit.js" defer></script>
+</head>
+<body style="margin:0">
+<div class="t-board">
+
+  <!-- 화면 1: 목록에서 고르기 -->
+  <div class="t-board-item">
+    <div class="t-board-label">코스 선택 / 기본</div>
+    <div class="t-screen">
+      <div class="t-statusbar" data-ds="System/Status Bar iOS" data-variant="width=375" data-no-text><span class="t-time">9:41</span><span class="t-sys"><i class="t-sig"></i><i class="t-bat"></i></span></div>
+      <div class="t-topnav" data-ds="Navigation/Top Nav" data-variant="style=title-button">
+        <div class="t-left"><img class="t-icon" src="../assets/icons/icon-chevron-left-24.svg" alt=""></div>
+        <div class="t-title">코스 선택</div>
+        <div class="t-right"></div>
+      </div>
+      <div class="t-body">
+        <div class="t-option t-selected" data-ds="List/Option Item" data-variant="dark mode=false, selected=true, chevron=false">
+          <img class="t-icon s44" src="../assets/icons/icon-flag--type-korea.svg" alt=""><span class="t-grow">한국어</span>
+          <img class="t-icon" src="../assets/icons/icon-check-24.svg" alt="">
+        </div>
+        <div class="t-option" data-ds="List/Option Item" data-variant="dark mode=false, selected=false, chevron=false">
+          <img class="t-icon s44" src="../assets/icons/icon-flag--type-japan.svg" alt=""><span class="t-grow">일본어</span>
+        </div>
+        <div class="t-option" data-ds="List/Option Item" data-variant="dark mode=false, selected=false, chevron=false">
+          <img class="t-icon s44" src="../assets/icons/icon-flag--type-spanish.svg" alt=""><span class="t-grow">스페인어 (Beta)</span>
+        </div>
+      </div>
+      <div class="t-bottom">
+        <div class="t-btn" data-ds="Button/Full Width" data-variant="size=48, style=fill, state=enabled">계속하기</div>
+      </div>
+      <div class="t-homeindicator" data-ds="System/Home Indicator iOS" data-variant="dark mode=false" data-no-text></div>
+    </div>
+    <div class="t-board-note">선택된 칸만 민트 테두리. 아래 버튼은 화면에 하나뿐인 fill 버튼.</div>
+  </div>
+
+  <!-- 화면 2: 바텀시트 -->
+  <div class="t-board-item">
+    <div class="t-board-label">코스 선택 / 변경 확인 시트</div>
+    <div class="t-screen">
+      <div class="t-statusbar" data-ds="System/Status Bar iOS" data-variant="width=375" data-no-text><span class="t-time">9:41</span><span class="t-sys"><i class="t-sig"></i><i class="t-bat"></i></span></div>
+      <div class="t-topnav"><div class="t-left"><img class="t-icon" src="../assets/icons/icon-chevron-left-24.svg" alt=""></div><div class="t-title">코스 선택</div><div class="t-right"></div></div>
+      <div class="t-body"></div>
+      <div class="t-dim t-sheet-wrap">
+        <div class="t-sheet" data-ds="Bottom Sheet/Basic" data-variant="button=half" data-text="코스를 바꿀까요? / 지금까지의 기록은 그대로 남아요.">
+          <div class="t-top"><img class="t-icon" src="../assets/icons/icon-close-24.svg" alt=""></div>
+          <div class="t-text"><h3>코스를 바꿀까요?</h3><p>지금까지의 기록은 그대로 남아요.</p></div>
+          <div class="t-row">
+            <div class="t-btn t-secondary" data-ds="Button/Full Width" data-variant="size=48, style=secondary, state=enabled">취소</div>
+            <div class="t-btn" data-ds="Button/Full Width" data-variant="size=48, style=fill, state=enabled">바꾸기</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="t-board-note">짧은 쌍(취소/확인)이라 button=half. 딤은 background-dim-02.</div>
+  </div>
+
+  <!-- 화면 3: 확인 창 + 키트에 없는 부품 자리 -->
+  <div class="t-board-item">
+    <div class="t-board-label">학습 / 나가기 확인</div>
+    <div class="t-screen t-white">
+      <div class="t-statusbar" data-ds="System/Status Bar iOS" data-variant="width=375" data-no-text><span class="t-time">9:41</span><span class="t-sys"><i class="t-sig"></i><i class="t-bat"></i></span></div>
+      <div class="t-progress" data-ds="Progress/Linear" data-variant="state=in-progress" data-no-text><i style="width:40%"></i></div>
+      <div class="t-body" style="align-items:center;justify-content:center">
+        <div class="t-slot" style="width:335px;height:220px" data-ds="Word Card/Basic" data-variant="state=default_volume-on" data-text="학교">Word Card/Basic<br>state=default_volume-on</div>
+      </div>
+      <div class="t-homeindicator" data-ds="System/Home Indicator iOS" data-variant="dark mode=false" data-no-text></div>
+      <div class="t-dim">
+        <div class="t-dialog" data-ds="Dialog/Basic" data-variant="buttons=two, image=false" data-text="학습을 그만할까요? / 지금 나가면 이 레슨의 진행 상황이 저장되지 않아요.">
+          <div class="t-text"><h3>학습을 그만할까요?</h3><p>지금 나가면 이 레슨의 진행 상황이 저장되지 않아요.</p></div>
+          <div class="t-row">
+            <div class="t-btn t-secondary" data-ds="Button/Full Width" data-variant="size=48, style=secondary, state=enabled">나가기</div>
+            <div class="t-btn" data-ds="Button/Full Width" data-variant="size=48, style=fill, state=enabled">계속하기</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="t-board-note">키트에 없는 부품(Word Card/Basic)은 점선 이름 박스로 자리만 잡는다. 크기는 스펙 크기.</div>
+  </div>
+
+</div>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Weekly Progress
 
-위클리 프로그레스 요일 글자.
+위클리 프로그레스 요일 글자. 쓰는 곳(실제 앱): 레슨.
 
 속성: state:potion·default·completed
 

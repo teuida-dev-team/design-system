@@ -4,7 +4,7 @@
 
 퀴즈 보기 버튼 (글자·이미지·소리, 선택·정답·오답). • 언제: 레슨·보캡·리뷰 퀴즈의 보기 • 쓰지 말 것: 설정·언어처럼 하나 고르는 목록 (→ List/Option Item) • 함께: Word Card, Template/Quiz Screen • 쓰는 곳(실제 앱): 보캡.
 
-속성: state:off·on·done·failed·disable·disable2 / type:img and text·audio·text·04_audio·img and text-3line
+속성: state:off·done·failed·on·disable·disable2 / type:audio·04_audio·text·img and text·img and text-3lines·img and text-2lines
 
 - 스펙 (px, 기준 `state=off, type=audio`; 괄호 = 토큰 이름, "토큰 없음" = 숫자·색 직접):
   - 전체: 120x94, 세로 정렬, 여백 20 (Spacing/20), 간격 10 (Spacing/10), Corner Radius 16 (Radius/16), 면 background-secondary

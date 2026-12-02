@@ -2,6 +2,16 @@
 
 라이브러리와 사이트가 바뀐 내용이에요. 최신이 위에 있어요. 라이브러리는 주 1회 묶어서 게시하고, 게시 후 사이트도 다시 만들어요.
 
+## 2026-12-02
+
+- [시안 그리기 (피그마 없이)](mockup.html) 추가: 시안 키트(`kit/`)로 HTML 시안을 그리고 부품표를 붙여 넘기는 법
+- 부품 설명·속성·스펙을 지금 라이브러리 기준으로 다시 맞춤 (설명 162개, 스펙 20개)
+  - `Dialog/Basic`: 안 버튼이 Button/Full Width(Corner Radius 8, 높이 44, 취소는 style=secondary)
+  - `Bottom Sheet/Basic`: 버튼 배리언트 two·half 추가
+  - `Button/Full Width`: style=secondary 추가, 좌우 여백 16
+- 새 부품: `Input/Checkbox`, `Button/Social Login`, `Badge/Last Used`
+- 새 토큰: `status-badge-highlight` (민트 뱃지 바탕)
+
 ## 2026-11-05
 
 - 사이트 첫 공개 (초안)

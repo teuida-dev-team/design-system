@@ -2,9 +2,9 @@
 
 묶음: 공통 · Navigation
 
-탭바 셀. TabIcon(Home / Story / review / Community / Profile / premium-only) × Clicked × NewDot × Text. premium-only = 유료 스토리관 탭(왕관 육각형 아이콘). 2024-08 스토리관 유료화부터 스토리 탭 자리에 사용.
+탭바 셀. TabIcon(Home / Story / review / Community / Profile / premium-only) × Clicked × NewDot × Text. 2026-09-22에 review + Text=True 배리언트 추가. premium-only = 유료 스토리관 탭(왕관 육각형 아이콘). 2024-08 스토리관 유료화부터 스토리 탭 자리에 사용.
 
-속성: tabicon:review·premium-only·home·story·community·profile / clicked:true·false / newdot:false·true
+속성: tabicon:home·story·community·profile·review·premium-only / clicked:true·false / newdot:false·true / text:true·false
 
 - 스펙 (px, 기준 `tabicon=home, clicked=true, newdot=false, text=false`; 괄호 = 토큰 이름, "토큰 없음" = 숫자·색 직접):
   - 전체: 56x56, 세로 정렬, 여백 위아래 12 (Spacing/12) · 좌우 16 (Spacing/16), 간격 2 (Spacing/2)

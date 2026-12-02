@@ -2,7 +2,7 @@
 
 TEUIDA 앱 화면을 만들 때 보는 기준이에요. 디자이너, 개발자, 그리고 팀원이 쓰는 Claude가 같은 내용을 읽어요.
 
-- **이 사이트는 읽는 곳이에요.** 화면 작업은 피그마에서 해요. 피그마에 시안을 만들려면 피그마 편집 권한이 있어야 해요.
+- **이 사이트는 읽는 곳이에요.** 화면 작업은 피그마에서 해요. 피그마 편집 권한이 없으면 [시안 키트](mockup.html)로 HTML 시안을 그리고, 피그마로는 디자인 시스템 담당자가 옮겨요.
 - 원본은 피그마 라이브러리(Design Library)예요. 사이트와 피그마가 다르면 **피그마가 기준**이에요.
 - 마지막 갱신: 2026-12-02
 
@@ -12,7 +12,8 @@ TEUIDA 앱 화면을 만들 때 보는 기준이에요. 디자이너, 개발자,
 |---|---|---|
 | 디자이너 | 피그마 (편집 권한 필요) | [작업 규칙](rules.html) → [컴포넌트](components.html)에서 고르기 → [디스크립션](description.html) |
 | 개발자 | 앱 코드 | [컴포넌트](components.html)의 "스펙 보기" (크기·여백·부분별 토큰·배리언트별 차이) + [토큰](tokens.html) |
-| 팀원·개발자의 Claude | 앱 코드, 링크용 화면 등 | [`llms.txt`](llms.txt) → Markdown 문서와 `data/components.json` ([Claude용 안내](ai.html)) |
+| 팀원 (피그마 권한 없음) | HTML 시안 | [시안 그리기](mockup.html) → [컴포넌트](components.html)에서 고르기 → 부품표 달아 넘기기 |
+| 팀원·개발자의 Claude | HTML 시안, 앱 코드 | [`llms.txt`](llms.txt) → Markdown 문서와 `data/components.json` ([Claude용 안내](ai.html)) |
 
 ## 꼭 지킬 것
 

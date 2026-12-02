@@ -13,7 +13,7 @@
       - Frame 1904: 245x22, 세로 정렬
         - Text / titlebar: 245x22, 글자색 button-text-secondary, 글자 Subtitle 1/B
   - 배리언트 `state=default`: 327x74, 면 background-secondary, 글자 button-text-secondary
-  - 배리언트 `state=selected`: 327x74, 면 button-primary, 글자 button-text-tertiary
+  - 배리언트 `state=selected`: 327x74, 면 button-primary, 글자 button-text-primary
   - 배리언트 `state=selected` 자세히 (기준과 다른 부분):
     - 전체: 327x74, 세로 정렬, 여백 위아래 14 (토큰 없음) · 좌우 18 (토큰 없음), 간격 10 (Spacing/10), Corner Radius 8 (Radius/8), 면 button-primary
-          - Text / titlebar: 245x22, 글자색 button-text-tertiary, 글자 Subtitle 1/B
+          - Text / titlebar: 245x22, 글자색 button-text-primary, 글자 Subtitle 1/B

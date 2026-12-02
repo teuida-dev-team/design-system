@@ -15,4 +15,4 @@
       - slot · 보기 (Button/Choice: 335x240, 세로 정렬, 여백 위아래 0 · 좌우 12 (토큰 없음), Corner Radius 8 (토큰 없음), 면 #8A5CF5 (토큰 없음) 8%, 선 #8A5CF5 (토큰 없음) 1
         - 보기 (Button/Choice 2~4개, : 309x16, 글자색 #734DD9 (토큰 없음), 글자 Medium 13 (스타일 없음)
     - Bottom CTA: 375x100, 세로 정렬, 여백 위 12 (토큰 없음) · 오른 20 (screen-horizontal) · 아래 34 (토큰 없음) · 왼 20 (screen-horizontal)
-      - Button/Full Width: 335x54, 세로 정렬, 여백 위아래 14 (토큰 없음) · 좌우 18 (토큰 없음), 간격 10 (Spacing/10), Corner Radius 8 (Radius/8), 면 green-500 (기본 색), 선 border-primary 1, 부품 Button/Full Width
+      - Button/Full Width: 335x54, 세로 정렬, 여백 위아래 14 (토큰 없음) · 좌우 16 (Spacing/16), 간격 10 (Spacing/10), Corner Radius 8 (Radius/8), 면 green-500 (기본 색), 선 border-primary 1, 부품 Button/Full Width

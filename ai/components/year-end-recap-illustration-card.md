@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Year End Recap
 
-연말결산 일러스트 카드: 위에 일러스트, 아래에 작은 라벨·제목·설명 2줄. theme = 배경 색과 일러스트, 글자는 인스턴스에서 직접 바꿔 씀. 웹 온보딩 결과·이벤트 결과 카드에도 같은 구조로 씀.
+연말결산 일러스트 카드: 위에 일러스트, 아래에 작은 라벨·제목·설명 2줄. theme = 배경 색과 일러스트 (red·green·purple·blue), 글자는 인스턴스에서 직접 바꿔 씀. 지금은 연말결산 학습 스타일 결과(Persistent·Consistent·Precision·Deep Dive)와 웹 온보딩 결과에서 씀. 이벤트·결과 카드에도 같은 구조로 씀.
 
 속성: theme:green·red·purple·blue
 

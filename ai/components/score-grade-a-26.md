@@ -7,6 +7,6 @@
 - 스펙 (px; 괄호 = 토큰 이름, "토큰 없음" = 숫자·색 직접):
   - 전체: 26x26
     - Group 439: 26x26
-      - Ellipse 130: 26x26, 면 icon-highlight + 그라디언트, 선 button-text-tertiary 1
+      - Ellipse 130: 26x26, 면 icon-highlight + 그라디언트, 선 button-text-primary 1
       - A: 10x10, 면 icon-on-color
     - score/med/A: 26x26

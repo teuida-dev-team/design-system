@@ -16,7 +16,7 @@
   - 배리언트 `type=other01`: 360x52, 면 background-secondary, 선 border-secondary, 글자 text-primary
   - 배리언트 `type=other02`: 360x52, 면 background-secondary, 선 border-secondary, 글자 text-primary
   - 배리언트 `type=other03`: 360x52, 면 background-secondary, 선 border-secondary, 글자 text-primary
-  - 배리언트 `type=home(old)`: 360x52, 면 background-secondary, 선 border-secondary
+  - 배리언트 `type=home(old)`: 360x52, 면 background-secondary, 선 border-secondary, 글자 button-text-highlight
   - 배리언트 `type=other01` 자세히 (기준과 다른 부분):
       - Frame 662: 48x30, 가로 정렬
         - Text: 48x30, 글자색 text-primary, 글자 Head 2 - EB

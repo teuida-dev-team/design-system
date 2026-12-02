@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Streak
 
-스트릭 프리즈 아이템 (있음·빈 칸).
+스트릭 프리즈 아이템 (있음·빈 칸). 쓰는 곳(실제 앱): 스트릭.
 
 속성: type:streakfreeze·streakfreeze_empty
 

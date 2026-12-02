@@ -2,7 +2,7 @@
 
 묶음: 공통 · Dialog
 
-예전 가운데 팝업 모음(280px). 새 화면은 Dialog/Basic을 씀.
+예전 가운데 팝업 모음(280px). 새 화면은 Sheet/Dialog를 씀.
 
 속성: type:text·text+img 1·text+img 1+close+progressbar·text+img 2·text+img 2+close+progressbar
 
@@ -12,10 +12,10 @@
     - Lorem Ipsum is simply du: 240x40, 글자색 text-primary, 글자 Body 2 - R
     - Lorem Ipsum is simply du: 240x36, 글자색 text-secondary, 글자 Caption - R
   - 배리언트 `type=text`: 280x156, 면 background-secondary, 글자 text-primary
-  - 배리언트 `type=text+img 1`: 280x478, 면 background-secondary
-  - 배리언트 `type=text+img 1+close+progressbar`: 280x558, 면 background-secondary
-  - 배리언트 `type=text+img 2`: 280x478, 면 background-secondary
-  - 배리언트 `type=text+img 2+close+progressbar`: 280x480, 면 background-secondary
+  - 배리언트 `type=text+img 1`: 280x478, 면 background-secondary, 글자 text-primary
+  - 배리언트 `type=text+img 1+close+progressbar`: 280x558, 면 background-secondary, 글자 text-primary
+  - 배리언트 `type=text+img 2`: 280x478, 면 background-secondary, 글자 text-primary
+  - 배리언트 `type=text+img 2+close+progressbar`: 280x480, 면 background-secondary, 글자 text-primary
   - 배리언트 `type=text+img 1` 자세히 (기준과 다른 부분):
     - 전체: 280x478, 세로 정렬, 여백 위아래 0 · 좌우 20 (Spacing/20), 간격 16 (Spacing/16), 면 background-secondary
       - Image/Illust Times Spoke: 240x240, 부품 Image/Illust Times Spoken2

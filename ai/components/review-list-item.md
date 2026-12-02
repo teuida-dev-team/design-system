@@ -2,9 +2,9 @@
 
 묶음: 기능 전용 · Review
 
-리뷰 탭 배운 단어·표현 목록의 한 줄 335x78. 북마크, 단어와 발음, 소리 버튼이 들어감. list-item으로 첫·중간·마지막 줄 Corner Radius, lines로 1·2줄, romanization으로 발음 표기 유무를 고름.
+리뷰 탭 배운 단어·표현 목록의 한 줄 335x78. 북마크, 단어와 발음, 소리 버튼이 들어감. list-item으로 첫·중간·마지막 줄 모서리, lines로 1·2줄, romanization으로 발음 표기 유무를 고름.
 
-속성: lines:1·2 / language type:study·source / language:koen·jaen / list-item:first·middle·last
+속성: state:all-on / lines:1·2 / language type:study·source / language:koen·jaen / list-item:middle·first·last / romanization:on·off
 
 - 스펙 (px, 기준 `state=all-on, lines=1, language type=study, language=koen, list-item=middle, romanization=on`; 괄호 = 토큰 이름, "토큰 없음" = 숫자·색 직접):
   - 전체: 335x78, 가로 정렬, 여백 16 (Spacing/16), 간격 14 (토큰 없음), Corner Radius 16 (Radius/16), 면 background-secondary

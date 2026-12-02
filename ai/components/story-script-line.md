@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Story
 
-레슨 문장 한 줄 280x67(원문과 번역). 스토리 상세 view all 목록에 씀.
+레슨 문장 한 줄 280x67(원문과 번역). 스토리 상세 view all 목록에 씀. type으로 완료·기본을 고름.
 
 속성: type:default·focused(white back)·completed
 

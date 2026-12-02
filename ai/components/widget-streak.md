@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Widget
 
-iOS 홈화면 스트릭 위젯 본체.
+iOS 홈화면 스트릭 위젯 본체. state: todo / none / doing / doing_emergency / done.
 
 속성: state:none·todo·doing·doing/emergency·done
 

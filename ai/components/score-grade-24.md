@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Score
 
-발음 점수 등급 24.
+발음 점수 등급 24. 쓰는 곳(실제 앱): 스토리.
 
 속성: type:default·stroke_white
 

@@ -66,6 +66,7 @@
 | Button | button-primary-new | #00E2B9 |  | 사용하지 않음. button-primary를 씀. (쓰지 않음) |
 | Tooltip | tooltip-* |  |  | 툴팁·토스트 안에서만 씀 (bg-small #FFFDE8, bg-toast #616161, bg-primary #00E2B9 등). |
 | Status | status-badge | #FF7298 |  | 새 알림이 있음을 알리는 빨간 점 배지. |
+| Status | status-badge-highlight | #00E2B9 | green-500 | "최근에 쓴 것"처럼 긍정·강조를 나타내는 민트 뱃지 바탕. 알림·주의는 분홍 status-badge를 쓴다. |
 | Content | unit-badge-01 ~ 15 |  |  | 유닛 배지 색. 유닛 배지 부품 안에서만 씀 (8~13은 2~7 색을 순환). |
 | Collection | collection/* |  |  | 컬렉션 배지·화면 색. 컬렉션 부품 안에서만 씀. |
 

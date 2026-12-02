@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Unit Summary
 
-유닛 요약의 표현 한 줄 (소리·로마자, 위·가운데·아래).
+유닛 요약의 표현 한 줄 (소리·로마자, 위·가운데·아래). 쓰는 곳(실제 앱): 홈.
 
 속성: position:top·bottom·middle / state:volume-on·default / romanization:on·off
 

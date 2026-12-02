@@ -2,7 +2,7 @@
 
 묶음: 기능 전용 · Practice
 
-프랙티스 문제 영역. "Speak this sentence" + 문장 카드. 텍스트 규격: 한글 20pt / line-height 28pt, 로마자·모국어 12pt / line-height 16pt.
+프랙티스 문제 영역 — 정식 컴포넌트. "Speak this sentence" + 문장 카드. 텍스트 규격: 한글 20pt / line-height 28pt, 로마자·모국어 12pt / line-height 16pt.
 
 속성: viewportwidth:under 390x / stage:1
 

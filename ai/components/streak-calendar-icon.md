@@ -2,7 +2,7 @@
 
 묶음: 여러 기능 패턴 · Streak
 
-스트릭 캘린더 아이콘. state × day 조합 107배리언트. 시각화가 중요한 화면이라 day를 배리언트로 유지.
+스트릭 캘린더 아이콘. state × day 조합 107배리언트. day를 배리언트로 유지하는 것이 확정(2026-09-16) — 시각화가 중요한 화면이라 텍스트 속성으로 빼지 않음.
 
 속성: state:doing_evening·none·todo·doing_morning·doing_afternoon·doing_emergency / day:default·day1·day2…
 
