@@ -72,7 +72,7 @@
    "category": "Button",
    "status": "use",
    "description": "원형 아이콘 버튼 (소리·마이크·체크). • 언제: 글자 없이 아이콘 하나로 끝나는 작은 행동 (소리 듣기 등) • 쓰지 말 것: 글자가 필요한 행동 • 함께: Review/List Item, Word Card",
-   "variants": "state:mic·audio_ off·audio_m_off·audio_on·audio_m_on·ic_check",
+   "variants": "state:mic·audio_off·audio_m_off·audio_on·audio_m_on·ic_check",
    "image": "img/955-502.png",
    "spec": "data/specs/button-circle-icon.json",
    "spec_md": "ai/components/button-circle-icon.md"
@@ -545,7 +545,7 @@
    "category": "Progress",
    "status": "use",
    "description": "막대 하나와 점으로 된 단계 표시 120x6. state1 전체 개수, state2 현재 위치. 보캡 문제 진행 등.",
-   "variants": "state1:2·state7·3·4·5·6·7 / state2:1·2·3·4·5·6·7",
+   "variants": "state1:2·3·4·5·6·7 / state2:1·2·3·4·5·6·7",
    "image": "img/788-5964.png",
    "spec": "data/specs/progress-pagination-bar.json",
    "spec_md": "ai/components/progress-pagination-bar.md"
