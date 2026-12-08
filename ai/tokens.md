@@ -46,18 +46,18 @@
 | Border | border-error | #FF6F75 | red-400 | 에러가 난 입력창의 테두리. 에러 문구는 text-alert. |
 | Border | border-success | #3BEDBC | green-400 | 입력이 올바르게 끝난 입력창의 테두리. |
 | Button | button-primary | #00E2B9 | green-500 | 메인 CTA 버튼 배경. 한 화면에 한두 개만. |
-| Button | button-text-primary | #252525 | gray-800 | 메인 CTA 버튼 위의 글자. |
+| Button | button-text-primary | #FFFFFF | white | 메인 CTA 버튼(민트 면 button-primary) 위의 흰 글자. 민트 면 위 글자는 항상 이것. |
 | Button | button-second-primary | #FFFFFF | white | 어두운 배경 위의 흰색 CTA 버튼 배경. |
 | Button | button-secondary | #EFEFEF | gray-200 | 메인 CTA 옆에 두는 보조 버튼 배경. |
 | Button | button-text-secondary | #3F3F3F | gray-750 | 보조 버튼 위의 글자. |
 | Button | button-outline-secondary | #B7B7B7 | gray-400 | 보조 버튼의 테두리. |
 | Button | button-tertiary | #F5F5F5 | gray-100 | 보조 버튼보다 약한 3단계 버튼 배경. |
-| Button | button-text-tertiary | #FFFFFF | white | 3단계 버튼 위의 글자. |
+| Button | button-text-tertiary | #252525 | gray-800 | 3단계 버튼(button-tertiary) 위의 진한 글자. |
 | Button | button-inactive | #DFDFDF | gray-300 | 누를 수 없는 비활성 버튼 배경. 잠긴·비활성 회색 원에도 씀. |
 | Button | button-text-inactive | #9E9E9E | gray-500 | 비활성 버튼 위의 글자. |
 | Button | button-highlight | #3BEDBC | green-400 | 선택된 옵션 버튼, 열쇠 칩 테두리, Coming Soon 스티커처럼 브랜드 민트보다 밝게 써야 하는 곳. 브랜드 민트로 바꾸지 않음. |
 | Button | button-highlight-soft | #E8FFF2 | green-50 | 선택된 옵션 버튼, 열쇠 칩, Try Premium 같은 연한 민트 버튼 면. 글자는 button-text-highlight. |
-| Button | button-text-highlight | #00A1A2 | green-700 | 선택된 옵션 버튼 위의 글자. |
+| Button | button-text-highlight | #00A1A2 | green-700 | 연한 민트 면(button-highlight-soft) 위의 진한 민트 글자. 민트 면(button-primary) 위에는 쓰지 않음 → button-text-primary(흰색). |
 | Button | button-unfilled | #E8E8E8 | gray-250 | 아직 채워지지 않은 버튼·칩 배경, 이미지가 들어갈 빈 회색 카드. |
 | Button | gradient-unfilled | #DFDFDF | gray-300 | 진행바·게이지에서 아직 채워지지 않은 부분. |
 | Button | button-floating-background-inactive | #9E9E9E | gray-500 | 비활성 플로팅 버튼 배경. |

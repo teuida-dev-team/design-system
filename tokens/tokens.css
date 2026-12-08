@@ -1,4 +1,4 @@
-/* TEUIDA 디자인 시스템 토큰 (라이트 모드, 2026-12-02) */
+/* TEUIDA 디자인 시스템 토큰 (라이트 모드, 2026-12-08) */
 :root {
   --color-background-primary: #F5F5F5;
   --color-background-secondary: #FFFFFF;
@@ -39,13 +39,13 @@
   --color-border-error: #FF6F75;
   --color-border-success: #3BEDBC;
   --color-button-primary: #00E2B9;
-  --color-button-text-primary: #252525;
+  --color-button-text-primary: #FFFFFF;
   --color-button-second-primary: #FFFFFF;
   --color-button-secondary: #EFEFEF;
   --color-button-text-secondary: #3F3F3F;
   --color-button-outline-secondary: #B7B7B7;
   --color-button-tertiary: #F5F5F5;
-  --color-button-text-tertiary: #FFFFFF;
+  --color-button-text-tertiary: #252525;
   --color-button-inactive: #DFDFDF;
   --color-button-text-inactive: #9E9E9E;
   --color-button-highlight: #3BEDBC;

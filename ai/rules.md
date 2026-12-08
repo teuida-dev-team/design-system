@@ -36,7 +36,8 @@
 | 기본 / 보조 / 약한 보조 / 선택 안 된 탭 / 강조 아이콘 | `icon-primary` / `icon-secondary` / `icon-tertiary` / `icon-unselected` / `icon-highlight` |
 | 구분선·카드 테두리 / 선택·포커스 테두리 | `border-secondary` / `border-highlight` |
 | 버튼 면·버튼 글자 | `button-*`는 **버튼 부품 안에서만**. 버튼이 아닌 민트 글자는 `text-highlight` |
-| 연한 민트 알약 버튼 ("Try Premium for Free") | 면 `button-highlight-soft` + 글자 `button-text-highlight` |
+| 민트 버튼·선택된 옵션 (민트 면) | 면 `button-primary` + 글자 `button-text-primary` (**흰색**). 진한 회색·진한 민트 글자 금지 |
+| 연한 민트 알약 버튼 ("Try Premium for Free") | 면 `button-highlight-soft` + 글자 `button-text-highlight` (진한 민트는 연한 민트 면 위에서만) |
 | 일부러 밝게 쓰는 민트 (열쇠 칩 테두리, Coming Soon 스티커) | `button-highlight` (브랜드 민트로 바꾸지 않음) |
 | 이미지가 들어갈 빈 회색 카드 | `button-unfilled` |
 | 잠긴·비활성 회색 원·버튼 | `button-inactive` |
