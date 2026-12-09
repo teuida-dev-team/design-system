@@ -98,8 +98,8 @@
 
 ## Shadow
 
-- Shadow/Soft 12: 떠 있는 버튼
-- Shadow/Soft 8: 작은 떠 있는 요소
+- Shadow/Soft 12: 화면 위에 떠 있는 버튼(스트릭 플로팅 버튼)에만. 카드·말풍선·툴팁·선택된 옵션에는 쓰지 않음
+- Shadow/Soft 8: 떠 있는 버튼 안의 작은 요소에만. 그 밖에는 그림자 없음
 
 ## Text Style (Noto Sans)
 

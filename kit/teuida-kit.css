@@ -17,7 +17,7 @@
   position: relative; width: 375px; height: 812px; overflow: hidden; flex: none;
   display: flex; flex-direction: column; box-sizing: border-box;
   background: var(--color-background-primary); color: var(--color-text-primary);
-  font-family: var(--t-font); box-shadow: 0 2px 16px rgba(0, 0, 0, .08);
+  font-family: var(--t-font); outline: 1px solid var(--color-border-secondary); /* 그림자 없음: 앱 화면에는 그림자를 쓰지 않아요 (작업 규칙 "그림자") */
 }
 .t-screen *, .t-screen *::before, .t-screen *::after { box-sizing: border-box; }
 .t-screen.t-white { background: var(--color-background-secondary); }
