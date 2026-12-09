@@ -6,7 +6,7 @@
 
 - 규칙 추가: 그림자(작업 규칙 페이지)는 기본으로 쓰지 않아요. 떠 있는 버튼(스트릭 플로팅 버튼)과 글래스·iOS 시스템 부품만 예외. 카드·말풍선·툴팁·선택된 옵션에는 넣지 않아요.
 - 시안 키트: 화면 틀 그림자를 얇은 테두리로 바꿈. 넘기기 전 확인 목록에 "그림자 없음" 추가.
-- 라이브러리: `Tooltip/Mini`, `Story/Line Card Swipe Guide` 말풍선, `Button/Choice` 선택·오답 상태, `Speaking/VUI` 마이크 버튼의 그림자 뺌 (게시 대기)
+- 라이브러리: `Tooltip/Mini`, `Story/Line Card Swipe Guide` 말풍선, `Button/Choice` 선택·오답 상태, `Speaking/VUI` 마이크 버튼의 그림자 뺌 (게시함)
 
 ## 2026-12-08
 
